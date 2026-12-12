@@ -26,4 +26,4 @@ gh pr create --fill
 gh pr merge --squash
 ```
 
-Disco deploys `main` a few seconds after the merge.
+Disco deploys `main` a few seconds after the merge. To see the deployments and their status: `disco deploy:list --project guicalabria-dev-site-public`.
